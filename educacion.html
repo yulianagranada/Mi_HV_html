@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Educación - Leidy Yuliana Granada</title>
+    <meta name="author" content="Leidy Yuliana Granada Trujillo">
+    <meta name="keywords" content="Educación, Estudios, Hoja de Vida, Leidy Granada">
+    <meta name="description" content="Formación académica de Leidy Yuliana Granada Trujillo.">
+  </head>
+  <body>
+    <header>
+      <div style="
+        width: 120px; height: 120px; border-radius: 50%;
+        background-color: #003366; color: white;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 36px; font-family: Arial, sans-serif; font-weight: bold;
+      ">
+        LYG
+      </div>
+      <h1>Hoja de Vida</h1>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="educacion.html">Educación</a></li>
+        <li><a href="experiencia.html">Experiencia</a></li>
+      </ul>
+    </nav>
+
+    <section>
+      <h2>Educación</h2>
+      <table border="1" cellpadding="5" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Año</th>
+            <th>Institución</th>
+            <th>Lugar</th>
+            <th>Culminó</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2012</td>
+            <td>Institución Educativa Villamaría</td>
+            <td>Villamaría, Caldas</td>
+            <td>Sí</td>
+          </tr>
+          <tr>
+            <td>2012</td>
+            <td>Instituto Inmedent</td>
+            <td>Villamaría, Caldas</td>
+            <td>Sí - Técnico Auxiliar de Enfermería</td>
+          </tr>
+          <tr>
+            <td>2025</td>
+            <td>Universidad de Manizales</td>
+            <td>Manizales, Caldas</td>
+            <td>En curso - Ingeniería en Sistemas y Telecomunicaciones</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Agregar Estudios</h2>
+      <form>
+        <label for="anio">Año:</label>
+        <select id="anio" name="anio" required>
+          <option value="">Seleccione...</option>
+          <option>2025</option>
+          <option>2024</option>
+          <option>2023</option>
+        </select><br><br>
+
+        <label for="institucion">Institución:</label>
+        <input type="text" id="institucion" name="institucion" required><br><br>
+
+        <label for="lugar">Lugar:</label>
+        <textarea id="lugar" name="lugar" rows="2"></textarea><br><br>
+
+        <p>¿Culminó?</p>
+        <input type="radio" id="si" name="culmino" value="sí"> Sí
+        <input type="radio" id="no" name="culmino" value="no"> No<br><br>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>Correo: <a href="mailto:yulianagranada0918@gmail.com">yulianagranada0918@gmail.com</a></p>
+      <p>Teléfono: 320 513 3908</p>
+    </footer>
+  </body>
+</html>
